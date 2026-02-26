@@ -1,0 +1,120 @@
+2026-02-26 21:22:35,059 | INFO | CareerOS | Application started
+2026-02-26 21:22:35,738 | INFO | CareerOS | Service selected: Cover Letter
+2026-02-26 21:22:35,740 | INFO | CareerOS | Creating Groq LLM instance
+2026-02-26 21:23:08,238 | INFO | CareerOS | Application started
+2026-02-26 21:23:08,242 | INFO | CareerOS | Service selected: Cover Letter
+2026-02-26 21:23:08,242 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:23:13,032 | INFO | CareerOS | Application started
+2026-02-26 21:23:13,038 | INFO | CareerOS | Service selected: Cover Letter
+2026-02-26 21:23:13,040 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:23:16,910 | INFO | CareerOS | Application started
+2026-02-26 21:23:16,913 | INFO | CareerOS | Service selected: Cover Letter
+2026-02-26 21:23:16,915 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:23:16,917 | INFO | CareerOS | Starting resume text extraction
+2026-02-26 21:23:17,595 | INFO | CareerOS | Resume extraction successful
+2026-02-26 21:23:17,597 | INFO | CareerOS | Temporary file cleaned up
+2026-02-26 21:23:27,034 | INFO | CareerOS | Application started
+2026-02-26 21:23:27,037 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:23:27,037 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:23:34,852 | INFO | CareerOS | Application started
+2026-02-26 21:23:34,855 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:23:34,856 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:23:36,306 | INFO | CareerOS | Application started
+2026-02-26 21:23:36,308 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:23:36,309 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:23:36,312 | INFO | CareerOS | Starting resume text extraction
+2026-02-26 21:23:36,638 | INFO | CareerOS | Resume extraction successful
+2026-02-26 21:23:36,639 | INFO | CareerOS | Temporary file cleaned up
+2026-02-26 21:23:54,773 | INFO | CareerOS | Application started
+2026-02-26 21:23:54,779 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:23:54,782 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:23:54,934 | INFO | CareerOS | Application started
+2026-02-26 21:23:54,938 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:23:54,939 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:23:56,791 | INFO | CareerOS | Application started
+2026-02-26 21:23:56,794 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:23:56,795 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:23:56,798 | INFO | CareerOS | Starting resume text extraction
+2026-02-26 21:23:57,125 | INFO | CareerOS | Resume extraction successful
+2026-02-26 21:23:57,126 | INFO | CareerOS | Temporary file cleaned up
+2026-02-26 21:24:11,074 | INFO | CareerOS | Application started
+2026-02-26 21:24:11,079 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:24:11,080 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:24:11,254 | INFO | CareerOS | Application started
+2026-02-26 21:24:11,259 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:24:11,260 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:24:12,959 | INFO | CareerOS | Application started
+2026-02-26 21:24:12,963 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:24:12,963 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:24:12,968 | INFO | CareerOS | Starting resume text extraction
+2026-02-26 21:24:13,193 | INFO | CareerOS | Resume extraction successful
+2026-02-26 21:24:13,194 | INFO | CareerOS | Temporary file cleaned up
+2026-02-26 21:25:29,007 | INFO | CareerOS | Application started
+2026-02-26 21:25:29,048 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:25:29,054 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:25:29,333 | INFO | CareerOS | Application started
+2026-02-26 21:25:29,338 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:25:29,342 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:25:31,351 | INFO | CareerOS | Application started
+2026-02-26 21:25:31,355 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:25:31,356 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:25:31,368 | INFO | CareerOS | Starting resume text extraction
+2026-02-26 21:25:32,469 | INFO | CareerOS | Resume extraction successful
+2026-02-26 21:25:32,471 | INFO | CareerOS | Temporary file cleaned up
+2026-02-26 21:25:59,719 | INFO | CareerOS | Application started
+2026-02-26 21:25:59,722 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:25:59,727 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:25:59,738 | INFO | CareerOS | Starting resume text extraction
+2026-02-26 21:26:01,808 | INFO | CareerOS | Resume extraction successful
+2026-02-26 21:26:01,809 | INFO | CareerOS | Temporary file cleaned up
+2026-02-26 21:26:09,383 | INFO | CareerOS | Application started
+2026-02-26 21:26:09,410 | INFO | CareerOS | Service selected: Cover Letter
+2026-02-26 21:26:09,417 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:26:19,729 | INFO | CareerOS | Application started
+2026-02-26 21:26:19,733 | INFO | CareerOS | Service selected: Cover Letter
+2026-02-26 21:26:19,733 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:26:28,650 | INFO | CareerOS | Application started
+2026-02-26 21:26:28,654 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:26:28,655 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:26:38,035 | INFO | CareerOS | Application started
+2026-02-26 21:26:38,052 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:26:38,068 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:26:40,509 | INFO | CareerOS | Application started
+2026-02-26 21:26:40,525 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:26:40,532 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:26:40,548 | INFO | CareerOS | Starting resume text extraction
+2026-02-26 21:26:41,335 | INFO | CareerOS | Resume extraction successful
+2026-02-26 21:26:41,337 | INFO | CareerOS | Temporary file cleaned up
+2026-02-26 21:27:57,047 | INFO | CareerOS | Application started
+2026-02-26 21:27:57,068 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:27:57,071 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:27:57,088 | INFO | CareerOS | Starting resume text extraction
+2026-02-26 21:27:58,418 | INFO | CareerOS | Resume extraction successful
+2026-02-26 21:27:58,420 | INFO | CareerOS | Temporary file cleaned up
+2026-02-26 21:28:32,965 | INFO | CareerOS | Application started
+2026-02-26 21:28:32,969 | INFO | CareerOS | Service selected: Resume Checker
+2026-02-26 21:28:32,971 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:28:35,760 | INFO | CareerOS | Application started
+2026-02-26 21:28:35,764 | INFO | CareerOS | Service selected: Resume Checker
+2026-02-26 21:28:35,764 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:28:35,769 | INFO | CareerOS | Starting resume text extraction
+2026-02-26 21:28:36,111 | INFO | CareerOS | Resume extraction successful
+2026-02-26 21:28:36,113 | INFO | CareerOS | Temporary file cleaned up
+2026-02-26 21:28:56,681 | INFO | CareerOS | Application started
+2026-02-26 21:28:56,683 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:28:56,683 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:29:02,348 | INFO | CareerOS | Application started
+2026-02-26 21:29:02,349 | INFO | CareerOS | Service selected: Resume Matcher
+2026-02-26 21:29:02,350 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:29:02,352 | INFO | CareerOS | Starting resume text extraction
+2026-02-26 21:29:03,290 | INFO | CareerOS | Resume extraction successful
+2026-02-26 21:29:03,292 | INFO | CareerOS | Temporary file cleaned up
+2026-02-26 21:29:07,284 | INFO | CareerOS | Application started
+2026-02-26 21:29:07,287 | INFO | CareerOS | Service selected: Resume Checker
+2026-02-26 21:29:07,288 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:29:09,492 | INFO | CareerOS | Application started
+2026-02-26 21:29:09,496 | INFO | CareerOS | Service selected: Resume Checker
+2026-02-26 21:29:09,496 | INFO | CareerOS | Reusing existing Groq LLM instance
+2026-02-26 21:29:09,498 | INFO | CareerOS | Starting resume text extraction
+2026-02-26 21:29:09,936 | INFO | CareerOS | Resume extraction successful
+2026-02-26 21:29:09,945 | INFO | CareerOS | Temporary file cleaned up
